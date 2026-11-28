@@ -16,7 +16,7 @@ function createApp({ store = new UrlStore(), shortenLimit = { windowMs: 15 * 60 
   const app = express();
   app.disable("x-powered-by");
   app.set("trust proxy", 1); // behind one reverse proxy layer
-  app.use(hemlet({
+  app.use(helmet({
     contentSecurityPolicy: { directives: { defaultSrc: ["'self'"] } },
     referrerPolicy: { policy: "no-referrer" },
   }));
