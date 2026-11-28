@@ -1,0 +1,21 @@
+{
+  "name": "shortn",
+  "version": "0.1.0",
+  "description": "Security-hardened URL shortener API: rate limited, input validated, redirect-safe.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0"
+  },
+  "devDependencies": {},
+  "license": "MIT"
+}
